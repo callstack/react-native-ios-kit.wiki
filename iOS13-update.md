@@ -16,4 +16,4 @@
    - [Segmented Control](https://developer.apple.com/design/human-interface-guidelines/ios/controls/segmented-controls/)
 
 3. Investigate Android support
-4. Update HomePage (Docosaurus)
+4. Update Docs Page (Docosaurus)
