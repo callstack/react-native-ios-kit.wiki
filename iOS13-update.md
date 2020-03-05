@@ -14,3 +14,5 @@
    - rethink [System Colors](https://developer.apple.com/design/human-interface-guidelines/ios/visual-design/color/)
    - [Navigation Bars](https://developer.apple.com/design/human-interface-guidelines/ios/bars/navigation-bars/)
    - [Segmented Control](https://developer.apple.com/design/human-interface-guidelines/ios/controls/segmented-controls/)
+
+3. Investigate Android support
